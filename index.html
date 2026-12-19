@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>幽霊は落とし物をしない 第1話 影の通り魔 確認用</title>
+<style>
+body{margin:0;background:#141418;color:#eee;font-family:-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif}
+main{max-width:960px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:8px 0 4px;word-break:keep-all;overflow-wrap:anywhere}
+h2{font-size:16px;margin:24px 0 8px;border-left:4px solid #d9a441;padding-left:8px}
+.sub{color:#aaa;font-size:14px;margin:0 0 10px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+video{width:100%;background:#000;border-radius:6px;display:block}
+.notes{color:#ccc;font-size:14px;line-height:1.7;padding-left:20px;margin:10px 0 0}
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.parts button{background:#26262c;color:#eee;border:1px solid #3a3a44;border-radius:6px;padding:10px 8px;font-size:15px;text-align:left}
+.parts button span{display:block;color:#aaa;font-size:13px;margin-top:2px}
+ul.pages{list-style:none;padding:0;margin:0}
+ul.pages li{padding:10px 0;border-bottom:1px solid #2c2c34;line-height:1.6}
+ul.pages a{color:#d9a441;font-size:15px}
+.st{display:inline-block;border:1px solid;border-radius:4px;font-size:12px;padding:0 6px;margin-left:8px}
+.d{color:#888;font-size:13px;margin-left:8px}
+</style></head><body><main>
+<h1>幽霊は落とし物をしない 第1話 影の通り魔</h1>
+<p class="sub">制作中の確認用（ブロック1〜2 通し 1分12秒）　12月19日版（1本目）</p>
+<video id="v" src="ep01_v1.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+<ul class="notes"><li>ブロック1（タイトルまで）は OK をいただいた第4版です</li><li>0:35 から ブロック2「前の晩の事件」の第1版を足しました（判定待ち）</li></ul>
+<h2>区切りへ飛ぶ</h2>
+<div class="parts" id="parts"></div>
+<h2>修正中の確認用</h2>
+<ul class="pages"><li><a href="ep01_b02_v1.html">ブロック2 前の晩の事件 第1版</a><span class="st" style="border-color:#e0a040;color:#e0a040">判定待ち</span><span class="d">12月19日</span></li><li><a href="ep01_b01_v4.html">ブロック1 タイトルまで 第4版（誠の新しい声に差し替え）と誠の台詞47行の通し</a><span class="st" style="border-color:#6c6;color:#6c6">OK</span><span class="d">12月19日</span></li></ul>
+</main>
+<script>
+const parts=[["ブロック1", "夜の怪奇事件", 0.0], ["ブロック1", "朝の町と交番", 9.0], ["ブロック1", "タイトル", 31.1], ["ブロック2", "前の晩 店じまい", 35.1], ["ブロック2", "壁の大きな影", 47.2], ["ブロック2", "悲鳴と転落", 61.2]];
+const v=document.getElementById("v"), box=document.getElementById("parts");
+const mm=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,"0")}`;
+for(const [n,w,t] of parts){const b=document.createElement("button");b.innerHTML=`${n} ${mm(t)}<span>${w}</span>`;
+b.onclick=()=>{v.currentTime=t;v.play();window.scrollTo({top:0,behavior:"smooth"});};box.appendChild(b);}
+</script>
+</body></html>
