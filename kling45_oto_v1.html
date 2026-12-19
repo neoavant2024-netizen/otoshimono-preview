@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="ja"><head><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><title>Kling 4.5 のテスト 幽霊は落とし物をしない</title><style>body{font-family:"Yu Gothic UI","Meiryo",sans-serif;background:#16181d;color:#e8e8e8;max-width:980px;margin:24px auto;padding:0 16px;line-height:1.7}
+h1{font-size:22px}h2{font-size:19px;border-left:5px solid #6a9;padding-left:10px;margin-top:38px}h3{font-size:16px;margin:26px 0 6px;color:#cde}
+.sub{color:#aab;font-size:14px}video{width:100%;background:#000}table{border-collapse:collapse;width:100%;font-size:15px}
+td{border-bottom:1px solid #333;padding:6px 8px;vertical-align:top}td:first-child{white-space:nowrap;color:#9cb}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair div{font-size:14px;color:#aab}
+.line{background:#22262e;border-radius:6px;padding:8px 12px;font-size:15px}
+ul li{margin:4px 0}.good{color:#8d8}.bad{color:#e99}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
+</style><style>
+video{width:100%;max-width:100%;background:#000;display:block}
+audio{width:100%;max-width:100%}
+img{max-width:100%;height:auto}
+.pv-back{display:inline-block;margin:4px 0 10px;color:#d9a441;font-size:15px}
+.pv-seek{color:#d9a441;text-decoration:underline;cursor:pointer}
+.pv-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){
+ body{margin:10px auto !important;padding:0 10px !important;font-size:15px}
+ h1{font-size:19px !important} h2{font-size:16px !important}
+ table{font-size:14px !important}
+ td,th{padding:6px 4px !important}
+ td:first-child,td:nth-child(2){white-space:normal}
+}
+</style></head><body><a class="pv-back" href="./">← 最新版の通しへ戻る</a>
+<h1>Kling 4.5 のテスト 幽霊は落とし物をしない</h1>
+<p class="sub">12月19日　Kling 4.5 Preview（12月14日公開の最新版）で作ったテスト</p>
+<p>ブロック1（夜の事件と着任の朝）とブロック2（前の晩の事件）の計72秒のうち、AI の動画の12カットを、新しい Kling 4.5 で作り直して入れ替えました。元の絵・カットの長さ・声・効果音・BGM は今の版と同じです。ブロック2は35.1秒から始まります。</p>
+<h2>今の版と Kling 4.5 を並べて見る</h2>
+<p class="sub">左が今の版　右が Kling 4.5　音は今の版の声・効果音・BGM</p>
+<video playsinline controls preload="metadata" src="kling45_oto_v1/oto_b0102_compare_v1.mp4"></video>
+<h2>Kling 4.5 の版を全画面で見る</h2>
+<p class="sub">AI の動画のカットだけを Kling 4.5 に入れ替えたもの　音は今の版と同じ（会話のカットは口と声の時刻が合っていない所があります）</p>
+<video playsinline controls preload="metadata" src="kling45_oto_v1/oto_b0102_kling_v1.mp4"></video>
+<h2>会話のカットを Kling 自身の声で聞く</h2>
+<p class="sub">Kling は外から声を受け取れないため、セリフを指示文に書いて Kling にしゃべらせました。左はこの作品の声、右は Kling が作った声です</p>
+<h3>02-04</h3>
+<div class="line">台本：よし、今日もおしまい<br>Kling がしゃべった言葉：よし 今日もおしまい<br><span class="sub">台本どおり</span></div>
+<div class="pair"><div>今の版（この作品の声）<video playsinline controls preload="metadata" src="kling45_oto_v1/02-04_now.mp4"></video></div>
+<div>Kling 4.5（Kling 自身の声）<video playsinline controls preload="metadata" src="kling45_oto_v1/02-04_klingvoice.mp4"></video></div></div>
+<h3>02-07</h3>
+<div class="line">台本：だれ？ だれかいるの？<br>Kling がしゃべった言葉：誰？ 誰かいるの？<br><span class="sub">台本どおり</span></div>
+<div class="pair"><div>今の版（この作品の声）<video playsinline controls preload="metadata" src="kling45_oto_v1/02-07_now.mp4"></video></div>
+<div>Kling 4.5（Kling 自身の声）<video playsinline controls preload="metadata" src="kling45_oto_v1/02-07_klingvoice.mp4"></video></div></div>
+<h3>02-10</h3>
+<div class="line">台本：いや！ 来ないで！<br>Kling がしゃべった言葉：いや！ 来ないでー！<br><span class="sub">台本どおり（語尾を長く伸ばした悲鳴）</span></div>
+<div class="pair"><div>今の版（この作品の声）<video playsinline controls preload="metadata" src="kling45_oto_v1/02-10_now.mp4"></video></div>
+<div>Kling 4.5（Kling 自身の声）<video playsinline controls preload="metadata" src="kling45_oto_v1/02-10_klingvoice.mp4"></video></div></div>
+<h2>気づいたこと</h2>
+<table><tr><td>形の崩れ</td><td>23カットすべて、手足や指の数の崩れ・顔の崩れ・にじみはありませんでした（にじみの検査は全カット合格）</td></tr><tr><td>動きの打ち方</td><td>人の動きは3コマ打ち（1秒に8枚の絵）で描かれていて、テレビアニメと同じ打ち方になっています。今の版では手元で打ち直していた所です。カメラが動くカットは背景が毎コマ動きます</td></tr><tr><td>セリフ</td><td>Kling は日本語のセリフを自分でしゃべれます。台本の8行は読み違いがありませんでした（「おはよ」が「おはよう」になった1か所だけ）</td></tr><tr><td>声と口</td><td>Kling には作った声を渡せません。そのため「Kling 4.5 の版」は今の版の声を重ねていて、口の動きと声の時刻が合っていない所があります。Kling の声を使うなら、声はカットごとに Kling が作ることになります</td></tr><tr><td>文字</td><td>隠れていた字が出てくる所は、Kling でも読めない字になりました（01-08 の貼り紙の下の行）。今の版と同じ方法で手元で正しい文字に直しています</td></tr><tr><td>影</td><td>壁の影（02-05・02-11・02-13）は、今の版と同じ道具で Kling の動画に重ねました。02-07 で Kling が描いた影は薄すぎたので、今の版と同じ濃さに直しています</td></tr><tr><td>02-11</td><td>Kling のさよは速く走り、約1秒で画面の外へ出ます（今の版は約2秒）。そのあと約1.9秒、だれもいない壁が映ります</td></tr><tr><td>足音</td><td>02-05・02-11 の足音は今の版のままなので、Kling の足の着く時刻とは合っていません</td></tr><tr><td>01-10</td><td>うなだれる芝居は指示どおりです。頭が前に傾くので、帽子の形が少し変わって見えます</td></tr><tr><td>そのまま</td><td>手元で作った止め絵のカットは今の版のままです。入れ替えたのは 01-02・01-07・01-08・01-10・02-03・02-04・02-05・02-07・02-10〜02-13 の12カットです</td></tr></table>
+<h2>費用</h2>
+<p>Higgsfield のクレジットで 222.5 クレジット（約11ドル）。1080p は1秒 2.5 クレジットで、リク 11カット・幽霊 12カットの計 86秒（215 クレジット）と、最初の試し1本（7.5 クレジット）です。</p>
+<p class="sub">判定をお願いします　Kling 4.5 を今後の作画に使うか（使うならどのカットの種類で使うか）と、会話のカットで Kling 自身の声を使う道があるか</p>
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  if(!vids.length) return;
+  function before(el){ var v=null; vids.forEach(function(x){ if(x.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING) v=x; }); return v||vids[0]; }
+  [].slice.call(document.querySelectorAll('td')).forEach(function(td){
+    var m=td.textContent.trim().match(/^(\d+(?:\.\d+)?)(?:秒|〜)/);
+    if(!m) return;
+    var v=before(td), t=parseFloat(m[1]);
+    td.classList.add('pv-seek');
+    td.title='押すとこの時刻から再生';
+    td.addEventListener('click',function(){ v.currentTime=t; v.play(); v.scrollIntoView({behavior:'smooth',block:'start'}); });
+  });
+  [].slice.call(document.querySelectorAll('td,th')).forEach(function(c){
+    var n=c.textContent.trim().length;
+    if(n<=6){ c.style.whiteSpace='nowrap'; return; }
+    var t=c.textContent.trim(), k=t.indexOf('（');
+    if(n<=14 && k>0 && !c.children.length){
+      var e=function(x){return x.replace(/&/g,'&amp;').replace(/</g,'&lt;');};
+      c.innerHTML='<span style="white-space:nowrap">'+e(t.slice(0,k))+'</span><wbr><span style="white-space:nowrap">'+e(t.slice(k))+'</span>';
+    }
+  });
+  [].slice.call(document.querySelectorAll('table')).forEach(function(t){
+    if(t.parentNode.classList.contains('pv-wrap')) return;
+    var w=document.createElement('div'); w.className='pv-wrap'; t.parentNode.insertBefore(w,t); w.appendChild(t);
+  });
+})();
+</script></body></html>
