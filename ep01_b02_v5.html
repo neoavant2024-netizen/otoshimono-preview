@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><title>第1話 ブロック2 第5版 悲鳴を「いや」だけに</title>
+<style>body{font-family:"Yu Gothic UI","Meiryo",sans-serif;background:#16181d;color:#e8e8e8;max-width:960px;margin:24px auto;padding:0 16px;line-height:1.7}
+h1{font-size:22px}h2{font-size:19px;border-left:5px solid #6a9;padding-left:10px;margin-top:34px}
+.sub{color:#aab;font-size:14px;margin:6px 0 4px}video{width:100%;border-radius:6px;display:block;background:#000}audio{width:100%}</style><style>
+video{width:100%;max-width:100%;background:#000;display:block}
+audio{width:100%;max-width:100%}
+img{max-width:100%;height:auto}
+.pv-back{display:inline-block;margin:4px 0 10px;color:#d9a441;font-size:15px}
+.pv-seek{color:#d9a441;text-decoration:underline;cursor:pointer}
+.pv-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){
+ body{margin:10px auto !important;padding:0 10px !important;font-size:15px}
+ h1{font-size:19px !important} h2{font-size:16px !important}
+ table{font-size:14px !important}
+ td,th{padding:6px 4px !important}
+ td:first-child,td:nth-child(2){white-space:normal}
+}
+</style></head><body><a class="pv-back" href="./">← 最新版の通しへ戻る</a>
+<h1>第1話 ブロック2 第5版 悲鳴を「いや」だけに</h1>
+<p class="sub">声は案2の鋭い悲鳴「いや」だけにして 「来ないで」はなくしました</p>
+<p class="sub">今までの動画は「来ないで」の分も口が動いていたので 口が「いや」の一回だけ大きく開く動画に作り直しました。悲鳴のあとは 口を開けたまま固まり その間に大きな影が振り下ろされます</p>
+
+<h2>悲鳴の場面</h2>
+<p class="sub">大きな影に気づく所から 悲鳴をあげて走り出す所まで（9.4秒）です</p>
+<video controls playsinline preload="metadata" src="ep01_b02_v5/ctx_v5.mp4"></video>
+<p class="sub">声だけ</p><audio controls preload="none" src="ep01_b02_v5/solo_v5.mp3"></audio>
+
+<p class="sub">ブロック2を頭から通して見るときは トップページの通しの 0:35 からご覧ください</p>
+<p class="sub">「気のせいかしら」の4案は ブロック2 第4版のページで引き続きお待ちしています</p>
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  if(!vids.length) return;
+  function before(el){ var v=null; vids.forEach(function(x){ if(x.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING) v=x; }); return v||vids[0]; }
+  [].slice.call(document.querySelectorAll('td')).forEach(function(td){
+    var m=td.textContent.trim().match(/^(\d+(?:\.\d+)?)(?:秒|〜)/);
+    if(!m) return;
+    var v=before(td), t=parseFloat(m[1]);
+    td.classList.add('pv-seek');
+    td.title='押すとこの時刻から再生';
+    td.addEventListener('click',function(){ v.currentTime=t; v.play(); v.scrollIntoView({behavior:'smooth',block:'start'}); });
+  });
+  [].slice.call(document.querySelectorAll('td,th')).forEach(function(c){
+    var n=c.textContent.trim().length;
+    if(n<=6){ c.style.whiteSpace='nowrap'; return; }
+    var t=c.textContent.trim(), k=t.indexOf('（');
+    if(n<=14 && k>0 && !c.children.length){
+      var e=function(x){return x.replace(/&/g,'&amp;').replace(/</g,'&lt;');};
+      c.innerHTML='<span style="white-space:nowrap">'+e(t.slice(0,k))+'</span><wbr><span style="white-space:nowrap">'+e(t.slice(k))+'</span>';
+    }
+  });
+  [].slice.call(document.querySelectorAll('table')).forEach(function(t){
+    if(t.parentNode.classList.contains('pv-wrap')) return;
+    var w=document.createElement('div'); w.className='pv-wrap'; t.parentNode.insertBefore(w,t); w.appendChild(t);
+  });
+})();
+</script></body></html>
